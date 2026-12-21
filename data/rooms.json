@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "A-101",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "101",
+  "name": "I B.COM 'A'"
+ },
+ {
+  "id": "A-102",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "102",
+  "name": "I B.COM 'B'"
+ },
+ {
+  "id": "A-105",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "105",
+  "name": "I B.COM PA 'A'"
+ },
+ {
+  "id": "A-106",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "106",
+  "name": "I B.COM PA 'B'"
+ },
+ {
+  "id": "A-201",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "201",
+  "name": "II B.COM 'A'"
+ },
+ {
+  "id": "A-202",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "202",
+  "name": "II B.COM 'B'"
+ },
+ {
+  "id": "A-204",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "204",
+  "name": "I M.Com"
+ },
+ {
+  "id": "A-205",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "205",
+  "name": "II B.COM PA 'B'"
+ },
+ {
+  "id": "A-206",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "206",
+  "name": "III B.Sc (ECS)"
+ },
+ {
+  "id": "A-301",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "301",
+  "name": "III B.COM 'B'"
+ },
+ {
+  "id": "A-302",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "302",
+  "name": "III B.COM 'A'"
+ },
+ {
+  "id": "A-303",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "303",
+  "name": "III B.COM PA 'A'"
+ },
+ {
+  "id": "A-304",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "304",
+  "name": "III B.COM PA 'B'"
+ },
+ {
+  "id": "A-305",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "305",
+  "name": "II M.Sc (ECS)"
+ },
+ {
+  "id": "A-306",
+  "block": "A",
+  "building": "Commerce Block",
+  "room": "306",
+  "name": "II M.Com"
+ },
+ {
+  "id": "B-111",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "111",
+  "name": "I B.COM CA 'A'"
+ },
+ {
+  "id": "B-112",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "112",
+  "name": "I B.COM CA 'B'"
+ },
+ {
+  "id": "B-113",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "113",
+  "name": "I B.COM BA"
+ },
+ {
+  "id": "B-114",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "114",
+  "name": "I B.COM (Corp.Sec)"
+ },
+ {
+  "id": "B-115",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "115",
+  "name": "II B.COM PA 'A'"
+ },
+ {
+  "id": "B-116",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "116",
+  "name": "II B.COM BA"
+ },
+ {
+  "id": "B-211",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "211",
+  "name": "II B.COM CA 'B'"
+ },
+ {
+  "id": "B-212",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "212",
+  "name": "III B.COM BA"
+ },
+ {
+  "id": "B-213",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "213",
+  "name": "II B.COM CA 'A'"
+ },
+ {
+  "id": "B-215",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "215",
+  "name": "II B.COM (Corp.Sec"
+ },
+ {
+  "id": "B-216",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "216",
+  "name": "III B.COM (Corp.Sec)"
+ },
+ {
+  "id": "B-311",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "311",
+  "name": "III B.COM CA 'A'"
+ },
+ {
+  "id": "B-312",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "312",
+  "name": "III B.COM CA 'B'"
+ },
+ {
+  "id": "B-313",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "313",
+  "name": "III B.COM IT 'A'"
+ },
+ {
+  "id": "B-314",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "314",
+  "name": "III B.COM IT 'B'"
+ },
+ {
+  "id": "B-316",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "316",
+  "name": "FRENCH"
+ },
+ {
+  "id": "B-317",
+  "block": "B",
+  "building": "Commerce Block",
+  "room": "317",
+  "name": "FRENCH"
+ },
+ {
+  "id": "C-121",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "121",
+  "name": "I B.COM A&F 'A'"
+ },
+ {
+  "id": "C-122",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "122",
+  "name": "I B.COM A&F 'B'"
+ },
+ {
+  "id": "C-123",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "123",
+  "name": "I B.COM (E.Com)"
+ },
+ {
+  "id": "C-124",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "124",
+  "name": "I MSC CS"
+ },
+ {
+  "id": "C-125",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "125",
+  "name": "I B.COM IT 'A'"
+ },
+ {
+  "id": "C-126",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "126",
+  "name": "I B.COM IT 'B'"
+ },
+ {
+  "id": "C-221",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "221",
+  "name": "II B.COM A&F 'A'"
+ },
+ {
+  "id": "C-222",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "222",
+  "name": "II B.COM A&F 'B'"
+ },
+ {
+  "id": "C-225",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "225",
+  "name": "II B.COM IT 'A'"
+ },
+ {
+  "id": "C-226",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "226",
+  "name": "II B.COM IT 'B'"
+ },
+ {
+  "id": "C-321",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "321",
+  "name": "III B.COM A&F 'A'"
+ },
+ {
+  "id": "C-322",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "322",
+  "name": "III B.COM A&F 'B'"
+ },
+ {
+  "id": "C-323",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "323",
+  "name": "I MIB"
+ },
+ {
+  "id": "C-324",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "324",
+  "name": "II MIB"
+ },
+ {
+  "id": "C-326",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "326",
+  "name": "III B.Com (E.Com)"
+ },
+ {
+  "id": "C-327",
+  "block": "C",
+  "building": "Commerce Block",
+  "room": "327",
+  "name": "II B.COM (E.Com)"
+ },
+ {
+  "id": "D-131",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "131",
+  "name": "I B.Sc Artificial Inteli 'A'"
+ },
+ {
+  "id": "D-132",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "132",
+  "name": "I B.Sc Artificial Inteli 'B'"
+ },
+ {
+  "id": "D-133",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "133",
+  "name": "II B.Sc Artificial Inteli 'A'"
+ },
+ {
+  "id": "D-135",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "135",
+  "name": "II B.Sc Artificial Inteli 'B'"
+ },
+ {
+  "id": "D-136",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "136",
+  "name": "III B.Sc Artificial Inteli 'A'"
+ },
+ {
+  "id": "D-231",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "231",
+  "name": "III B.Sc Artificial Inteli 'B'"
+ },
+ {
+  "id": "D-232",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "232",
+  "name": "III B.Sc SS"
+ },
+ {
+  "id": "D-233",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "233",
+  "name": "II B.Sc SS"
+ },
+ {
+  "id": "D-235",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "235",
+  "name": "II B.Sc (ECS)"
+ },
+ {
+  "id": "D-236",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "236",
+  "name": "I B.Sc (ECS)"
+ },
+ {
+  "id": "D-331",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "331",
+  "name": "I B.COM BPS 'A'"
+ },
+ {
+  "id": "D-332",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "332",
+  "name": "I B.COM (B&I) 'A'"
+ },
+ {
+  "id": "D-333",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "333",
+  "name": "III B.COM BPS 'A'"
+ },
+ {
+  "id": "D-334",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "334",
+  "name": "III B.Com (B&I)' A'"
+ },
+ {
+  "id": "D-335",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "335",
+  "name": "II B.COM BPS 'A'"
+ },
+ {
+  "id": "D-336",
+  "block": "D",
+  "building": "Commerce Block",
+  "room": "336",
+  "name": "II B.Com (B&I)' A'"
+ },
+ {
+  "id": "E-103",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "103",
+  "name": "FREE"
+ },
+ {
+  "id": "E-201",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "201",
+  "name": "II M.Sc IT"
+ },
+ {
+  "id": "E-301",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "301",
+  "name": "V M.Sc SS"
+ },
+ {
+  "id": "E-302",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "302",
+  "name": "II B.SC CSHM"
+ },
+ {
+  "id": "E-303",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "303",
+  "name": "I M.Sc IT"
+ },
+ {
+  "id": "E-304",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "304",
+  "name": "I MSc.CT"
+ },
+ {
+  "id": "E-305",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "305",
+  "name": "I B.SC CSHM"
+ },
+ {
+  "id": "E-306",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "306",
+  "name": "III B.Sc (CSHM)"
+ },
+ {
+  "id": "E-307",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "307",
+  "name": "II M.Sc SS"
+ },
+ {
+  "id": "E-308",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "308",
+  "name": "III MSC.SS"
+ },
+ {
+  "id": "E-309",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "309",
+  "name": "II MSc.CT"
+ },
+ {
+  "id": "E-310",
+  "block": "E",
+  "building": "Catering Science & Hotel Management",
+  "room": "310",
+  "name": "II MSc.CS"
+ },
+ {
+  "id": "F-101",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "101",
+  "name": "I B.SC (Cognitive)"
+ },
+ {
+  "id": "F-102",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "102",
+  "name": "I B.SC IT 'B'"
+ },
+ {
+  "id": "F-103",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "103",
+  "name": "I B.SC IT 'A'"
+ },
+ {
+  "id": "F-104",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "104",
+  "name": "II B.Sc IT 'A'"
+ },
+ {
+  "id": "F-105",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "105",
+  "name": "II B.Sc IT 'B'"
+ },
+ {
+  "id": "F-106",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "106",
+  "name": "II B.SC (Cognitive)"
+ },
+ {
+  "id": "F-301",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "301",
+  "name": "III B.Sc IT 'A'"
+ },
+ {
+  "id": "F-302",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "302",
+  "name": "III B.SC (Cognitive)"
+ },
+ {
+  "id": "F-303",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "303",
+  "name": "I M.Sc (SS)"
+ },
+ {
+  "id": "F-304",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "304",
+  "name": "III B.Sc IT 'B'"
+ },
+ {
+  "id": "F-307",
+  "block": "F",
+  "building": "Computer Application",
+  "room": "307",
+  "name": "FREE"
+ },
+ {
+  "id": "H-101",
+  "block": "H",
+  "building": "Management",
+  "room": "101",
+  "name": "I BBA \"A\""
+ },
+ {
+  "id": "H-103",
+  "block": "H",
+  "building": "Management",
+  "room": "103",
+  "name": "I BBA \"B\""
+ },
+ {
+  "id": "H-106",
+  "block": "H",
+  "building": "Management",
+  "room": "106",
+  "name": "I BBA CA 'A'"
+ },
+ {
+  "id": "H-108",
+  "block": "H",
+  "building": "Management",
+  "room": "108",
+  "name": "FREE"
+ },
+ {
+  "id": "H-109",
+  "block": "H",
+  "building": "Management",
+  "room": "109",
+  "name": "I BBA CA 'B'"
+ },
+ {
+  "id": "H-201",
+  "block": "H",
+  "building": "Management",
+  "room": "201",
+  "name": "II BBA CA 'A'"
+ },
+ {
+  "id": "H-202",
+  "block": "H",
+  "building": "Management",
+  "room": "202",
+  "name": "II BBA CA 'B'"
+ },
+ {
+  "id": "H-205",
+  "block": "H",
+  "building": "Management",
+  "room": "205",
+  "name": "II BBA 'A'"
+ },
+ {
+  "id": "H-206",
+  "block": "H",
+  "building": "Management",
+  "room": "206",
+  "name": "II BBA 'B'"
+ },
+ {
+  "id": "H-213",
+  "block": "H",
+  "building": "Management",
+  "room": "213",
+  "name": "I B.Sc ISM"
+ },
+ {
+  "id": "H-215",
+  "block": "H",
+  "building": "Management",
+  "room": "215",
+  "name": "I BBA Logistics"
+ },
+ {
+  "id": "H-216",
+  "block": "H",
+  "building": "Management",
+  "room": "216",
+  "name": "II BSC(ISM)"
+ },
+ {
+  "id": "H-301",
+  "block": "H",
+  "building": "Management",
+  "room": "301",
+  "name": "III BBA 'A'"
+ },
+ {
+  "id": "H-302",
+  "block": "H",
+  "building": "Management",
+  "room": "302",
+  "name": "III BBA ''B\""
+ },
+ {
+  "id": "H-303",
+  "block": "H",
+  "building": "Management",
+  "room": "303",
+  "name": "III B.Sc ISM"
+ },
+ {
+  "id": "H-304",
+  "block": "H",
+  "building": "Management",
+  "room": "304",
+  "name": "III BBA CA 'A'"
+ },
+ {
+  "id": "H-305",
+  "block": "H",
+  "building": "Management",
+  "room": "305",
+  "name": "III BBA CA 'B'"
+ },
+ {
+  "id": "H-306",
+  "block": "H",
+  "building": "Management",
+  "room": "306",
+  "name": "II BBA Logistics"
+ },
+ {
+  "id": "H-307",
+  "block": "H",
+  "building": "Management",
+  "room": "307",
+  "name": "FREE"
+ },
+ {
+  "id": "H-308",
+  "block": "H",
+  "building": "Management",
+  "room": "308",
+  "name": "I M.Sc Maths"
+ },
+ {
+  "id": "H-309",
+  "block": "H",
+  "building": "Management",
+  "room": "309",
+  "name": "II M.Sc Maths"
+ },
+ {
+  "id": "H-311",
+  "block": "H",
+  "building": "Management",
+  "room": "311",
+  "name": "I BSc.Maths"
+ },
+ {
+  "id": "H-312",
+  "block": "H",
+  "building": "Management",
+  "room": "312",
+  "name": "III BSc.Maths"
+ },
+ {
+  "id": "I-201",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "201",
+  "name": "I B.Sc CDF"
+ },
+ {
+  "id": "I-202",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "202",
+  "name": "III B.SC CDF"
+ },
+ {
+  "id": "I-205",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "205",
+  "name": "I B.SC BT"
+ },
+ {
+  "id": "I-206",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "206",
+  "name": "I M.SC BI"
+ },
+ {
+  "id": "I-207",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "207",
+  "name": "II M.SC BI"
+ },
+ {
+  "id": "I-208",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "208",
+  "name": "I BSC MB"
+ },
+ {
+  "id": "I-209",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "209",
+  "name": "II B.SC MB"
+ },
+ {
+  "id": "I-210",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "210",
+  "name": "II B.SC BT"
+ },
+ {
+  "id": "I-212",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "212",
+  "name": "III B.SC BT"
+ },
+ {
+  "id": "I-302",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "302",
+  "name": "I M.SC BT"
+ },
+ {
+  "id": "I-303",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "303",
+  "name": "II MSC BT"
+ },
+ {
+  "id": "I-305",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "305",
+  "name": "I B.SC PSYCHO 'A'"
+ },
+ {
+  "id": "I-307",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "307",
+  "name": "II B.SC PSYCHO 'A'"
+ },
+ {
+  "id": "I-308",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "308",
+  "name": "III B.SC PSYCHO 'A'"
+ },
+ {
+  "id": "I-309",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "309",
+  "name": "HINDI"
+ },
+ {
+  "id": "I-310",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "310",
+  "name": "III B.SC PSYCHO 'B'"
+ },
+ {
+  "id": "I-311",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "311",
+  "name": "HINDI"
+ },
+ {
+  "id": "I-313",
+  "block": "I",
+  "building": "Bio-Science",
+  "room": "313",
+  "name": "III B.SC MB"
+ },
+ {
+  "id": "L-L201",
+  "block": "L",
+  "building": "ECS & CDF",
+  "room": "L201",
+  "name": "II B.SC CDF"
+ },
+ {
+  "id": "L-L302",
+  "block": "L",
+  "building": "ECS & CDF",
+  "room": "L302",
+  "name": "I M.Sc (ECS)"
+ },
+ {
+  "id": "J-101",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "101",
+  "name": "I B.Sc CS 'A'"
+ },
+ {
+  "id": "J-102",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "102",
+  "name": "I B.Sc CS 'B'"
+ },
+ {
+  "id": "J-103",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "103",
+  "name": "I BCA 'A'"
+ },
+ {
+  "id": "J-104",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "104",
+  "name": "I BCA 'B'"
+ },
+ {
+  "id": "J-105",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "105",
+  "name": "I B.Sc CSA 'A'"
+ },
+ {
+  "id": "J-106",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "106",
+  "name": "I B.Sc CSA 'B'"
+ },
+ {
+  "id": "J-107",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "107",
+  "name": "I B.Sc SS"
+ },
+ {
+  "id": "J-201",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "201",
+  "name": "II BCA 'A'"
+ },
+ {
+  "id": "J-202",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "202",
+  "name": "II BCA 'B'"
+ },
+ {
+  "id": "J-203",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "203",
+  "name": "II B.Sc CT'A'"
+ },
+ {
+  "id": "J-204",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "204",
+  "name": "II B.Sc CT 'B'"
+ },
+ {
+  "id": "J-205",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "205",
+  "name": "I B.Sc CT 'A'"
+ },
+ {
+  "id": "J-206",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "206",
+  "name": "I B.Sc CT 'B'"
+ },
+ {
+  "id": "J-207",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "207",
+  "name": "I B.Sc Data Science 'A'"
+ },
+ {
+  "id": "J-208",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "208",
+  "name": "I B.Sc Data Science 'B'"
+ },
+ {
+  "id": "J-301",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "301",
+  "name": "II B.Sc Data Science'A'"
+ },
+ {
+  "id": "J-302",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "302",
+  "name": "II B.Sc Data Science 'B'"
+ },
+ {
+  "id": "J-303",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "303",
+  "name": "III B.Sc Data Science'A'"
+ },
+ {
+  "id": "J-304",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "304",
+  "name": "III B.Sc Data Science 'B'"
+ },
+ {
+  "id": "J-305",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "305",
+  "name": "II B.Sc CSA 'A'"
+ },
+ {
+  "id": "J-306",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "306",
+  "name": "II B.Sc CSA 'B'"
+ },
+ {
+  "id": "J-307",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "307",
+  "name": "II B.Sc CS 'A'"
+ },
+ {
+  "id": "J-308",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "308",
+  "name": "II B.Sc CS 'B'"
+ },
+ {
+  "id": "J-401",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "401",
+  "name": "III BCA 'A'"
+ },
+ {
+  "id": "J-402",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "402",
+  "name": "III BCA 'B'"
+ },
+ {
+  "id": "J-403",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "403",
+  "name": "III B.Sc CSA 'A'"
+ },
+ {
+  "id": "J-404",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "404",
+  "name": "III B.Sc CSA 'B'"
+ },
+ {
+  "id": "J-405",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "405",
+  "name": "III B.Sc CS 'A'"
+ },
+ {
+  "id": "J-406",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "406",
+  "name": "III B.Sc CS 'B'"
+ },
+ {
+  "id": "J-407",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "407",
+  "name": "III B.Sc CT 'A'"
+ },
+ {
+  "id": "J-408",
+  "block": "J",
+  "building": "Computer Science",
+  "room": "408",
+  "name": "III B.Sc CT 'B'"
+ },
+ {
+  "id": "N-303",
+  "block": "N",
+  "building": "Cafeteria & Seminar Halls",
+  "room": "303",
+  "name": "II MSW"
+ },
+ {
+  "id": "N-304",
+  "block": "N",
+  "building": "Cafeteria & Seminar Halls",
+  "room": "304",
+  "name": "I MSW"
+ },
+ {
+  "id": "N-305",
+  "block": "N",
+  "building": "Cafeteria & Seminar Halls",
+  "room": "305",
+  "name": "HINDI"
+ },
+ {
+  "id": "N-306",
+  "block": "N",
+  "building": "Cafeteria & Seminar Halls",
+  "room": "306",
+  "name": "FREE"
+ },
+ {
+  "id": "N-307",
+  "block": "N",
+  "building": "Cafeteria & Seminar Halls",
+  "room": "307",
+  "name": "I MA English"
+ },
+ {
+  "id": "N-308",
+  "block": "N",
+  "building": "Cafeteria & Seminar Halls",
+  "room": "308",
+  "name": "I BA English"
+ },
+ {
+  "id": "N-309",
+  "block": "N",
+  "building": "Cafeteria & Seminar Halls",
+  "room": "309",
+  "name": "III BA English"
+ }
+]

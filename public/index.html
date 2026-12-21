@@ -1,0 +1,180 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKASC Navigator</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+<h1>Where do you want to go?</h1>
+<label>You are at<select id="from"><option value="gps">My GPS location</option></select></label>
+<div id="status" aria-live="polite">Finding your location...</div>
+<label for="search">Destination</label>
+<input id="search" role="combobox" aria-expanded="false" aria-controls="list" aria-autocomplete="list" autocomplete="off" placeholder="Search block, department, class or room">
+<ul id="list" role="listbox" hidden></ul>
+<button id="go">Show route</button>
+<button id="nav" disabled>Start navigation</button>
+<div id="guide" aria-live="assertive" hidden></div>
+<div id="out" aria-live="polite"></div><div id="map"></div><img id="photo" hidden alt="">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const CAMPUS = [10.9376, 76.9592], OFF_ROUTE_M = 30, ARRIVED_M = 15, WEAK_GPS_M = 50;
+const map = L.map('map').setView(CAMPUS, 18);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 21, maxNativeZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+const layer = L.layerGroup().addTo(map);
+let places = [], selected = null, shown = [], active = -1;
+let me = null, dot, ring, route = null, nav = false, offCount = 0, lastRecalc = 0, wake = null, centred = false;
+const status = (t, bad) => { $('status').textContent = t; $('status').className = bad ? 'bad' : ''; };
+
+// ---- destination picker: state lives in `selected` ----
+const clean = s => s.toLowerCase().replace(/\s+/g, ' ').trim();
+function filter() {
+  const q = clean($('search').value);
+  shown = places.filter(p => p.id !== 'start' && clean(p.name).includes(q))
+    .sort((a, b) => (b.node !== null) - (a.node !== null)).slice(0, 60);
+  active = -1; render();
+}
+function render() {
+  $('list').replaceChildren(...shown.map((p, i) => {
+    const li = document.createElement('li');
+    li.role = 'option'; li.dataset.i = i; li.id = 'opt' + i;
+    li.setAttribute('aria-selected', i === active);
+    li.textContent = p.name;
+    if (p.node === null) { const s = document.createElement('small'); s.textContent = ' (route not recorded)'; li.append(s); }
+    return li;
+  }));
+  const open = shown.length > 0 && document.activeElement === $('search');
+  $('list').hidden = !open; $('search').setAttribute('aria-expanded', open);
+  if (active >= 0) { $('search').setAttribute('aria-activedescendant', 'opt' + active); $('opt' + active).scrollIntoView({ block: 'nearest' }); }
+}
+function choose(p) { selected = p; $('search').value = p.name; $('list').hidden = true; $('search').setAttribute('aria-expanded', false); }
+$('search').addEventListener('input', () => { selected = null; filter(); });
+$('search').addEventListener('focus', filter);
+$('search').addEventListener('blur', () => setTimeout(() => $('list').hidden = true, 150));
+$('search').addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    e.preventDefault(); if ($('list').hidden) filter();
+    active = (active + (e.key === 'ArrowDown' ? 1 : -1) + shown.length) % shown.length; render();
+  } else if (e.key === 'Enter') {
+    e.preventDefault(); if (active >= 0) choose(shown[active]); else if (shown.length === 1) choose(shown[0]); else $('go').click();
+  } else if (e.key === 'Escape') $('list').hidden = true;
+});
+$('list').addEventListener('mousedown', e => e.preventDefault()); // keep focus so the click lands
+$('list').addEventListener('click', e => { const li = e.target.closest('li'); if (li) choose(shown[+li.dataset.i]); });
+
+
+fetch('/api/places').then(r => r.json()).then(d => {
+  const seen = new Set();
+  places = d.filter(p => !seen.has(p.id) && !seen.has(clean(p.name)) && seen.add(p.id) && seen.add(clean(p.name)));
+  for (const p of places) if (p.node !== null) $('from').add(new Option(p.name, p.id));
+  const start = new URLSearchParams(location.search).get('start');
+  $('from').value = start && places.some(p => p.id === start && p.node !== null) ? start : 'gps';
+});
+
+// ---- live GPS ----
+if (!navigator.geolocation) status('This browser has no GPS support. Choose a starting point from the list.', true);
+else {
+  if (!isSecureContext) status('GPS needs a secure (https) address on phones. Open the https link, or choose a starting point.', true);
+  navigator.geolocation.watchPosition(onFix, onGpsError, { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 });
+}
+function onGpsError(e) {
+  const msg = { 1: 'Location permission was denied. Allow location for this site in your browser settings, then reload.',
+    2: 'Your location is unavailable. Turn on GPS or Location in your phone settings.',
+    3: 'Finding your location is taking too long. Move to open sky and wait.' }[e.code] || 'Could not read your location.';
+  status(msg + ' You can still pick a starting point from the list.', true);
+}
+function onFix(g) {
+  me = { lat: g.coords.latitude, lon: g.coords.longitude, acc: g.coords.accuracy };
+  const at = [me.lat, me.lon];
+  if (!dot) {
+    dot = L.circleMarker(at, { radius: 8, color: '#fff', weight: 3, fillColor: '#1a73e8', fillOpacity: 1 }).addTo(map).bindTooltip('You are here');
+    ring = L.circle(at, { radius: me.acc, color: '#1a73e8', weight: 1, fillOpacity: .12 }).addTo(map);
+  } else { dot.setLatLng(at); ring.setLatLng(at).setRadius(me.acc); }
+  const away = L.latLng(at).distanceTo(CAMPUS);
+  status(away > 3000 ? 'You appear to be away from the campus.' : `Location found (accuracy about ${Math.round(me.acc)} m)`, away > 3000);
+  if (!centred && !route && away < 3000) { map.setView(at, 19); centred = true; }
+  if (nav && route) track();
+}
+
+// ---- routing ----
+async function fetchRoute(fromGps) {
+  const q = new URLSearchParams({ to: selected.id });
+  if (fromGps) { q.set('lat', me.lat); q.set('lon', me.lon); } else q.set('from', $('from').value);
+  const r = await fetch('/api/route?' + q), d = await r.json();
+  if (!r.ok) throw new Error(d.error);
+  return d;
+}
+function drawRoute(d) {
+  layer.clearLayers();
+  const line = d.path.map(p => [p.lat, p.lon]);
+  const ll = line.map(p => L.latLng(p));
+  route = { d, line, ll, idx: d.steps.map(s => nearest(L.latLng(s.at)).i) };
+  L.polyline(line, { color: '#fff', weight: 11, opacity: .9 }).addTo(layer);
+  const poly = L.polyline(line, { color: '#1976d2', weight: 6 }).addTo(layer);
+  if (me && $('from').value === 'gps') L.polyline([[me.lat, me.lon], line[0]], { color: '#1976d2', weight: 3, dashArray: '4 8' }).addTo(layer);
+  L.circleMarker(line[0], { radius: 9, color: '#fff', weight: 3, fillColor: '#2e7d32', fillOpacity: 1 }).bindPopup('Start').addTo(layer);
+  d.steps.slice(1, -1).forEach((s, i) => L.marker(s.at, { icon: L.divIcon({ className: '', html: `<div class="turn">${i + 2}</div>`, iconSize: [22, 22] }) }).bindPopup(s.text).addTo(layer));
+  const end = L.marker(line.at(-1)).bindPopup(`<b>${d.destination.name}</b><br>${d.metres} m, about ${d.minutes} min`).addTo(layer);
+  $('out').innerHTML = `<h2>${d.metres} m, about ${d.minutes} min</h2><ol></ol>`;
+  d.steps.forEach(s => { const li = document.createElement('li'); li.textContent = s.text; li.onclick = () => map.flyTo(s.at, 20); $('out').querySelector('ol').append(li); });
+  if (d.destination.image) { $('photo').src = d.destination.image; $('photo').alt = d.destination.name; $('photo').hidden = false; } else $('photo').hidden = true;
+  $('nav').disabled = false;
+  return { poly, end };
+}
+function nearest(p) {
+  let i = 0, best = Infinity;
+  route.ll.forEach((q, k) => { const d = p.distanceTo(q); if (d < best) { best = d; i = k; } });
+  return { i, off: best };
+}
+const along = (a, b) => { let s = 0; for (let k = a; k < b; k++) s += route.ll[k].distanceTo(route.ll[k + 1]); return s; };
+
+$('go').onclick = async () => {
+  const say = t => $('out').textContent = t;
+  layer.clearLayers(); $('photo').hidden = true; route = null; $('nav').disabled = true; stopNav();
+  const target = selected || places.find(p => clean(p.name) === clean($('search').value));
+  if (!target) return say('Choose a destination from the list first.');
+  selected = target;
+  const gps = $('from').value === 'gps';
+  if (gps && !me) return say('Still waiting for your location. Allow location access, or choose a starting point.');
+  say('Finding your route...');
+  try {
+    const { poly, end } = drawRoute(await fetchRoute(gps));
+    map.invalidateSize(); map.fitBounds(L.featureGroup([poly, ...(me ? [dot] : [])]).getBounds(), { padding: [30, 30], maxZoom: 19 }); end.openPopup();
+  } catch (e) { say(e.message === 'Failed to fetch' ? 'Could not reach the server. Is it still running?' : e.message); }
+};
+
+// ---- live navigation ----
+$('nav').onclick = async () => {
+  if (nav) return stopNav();
+  if (!me) return status('Still waiting for your location.', true);
+  try { if ($('from').value !== 'gps') { $('from').value = 'gps'; drawRoute(await fetchRoute(true)); } } 
+  catch (e) { return status(e.message, true); }
+  nav = true; offCount = 0; $('nav').textContent = 'Stop navigation';
+  try { wake = await navigator.wakeLock?.request('screen'); } catch {}
+  map.setView([me.lat, me.lon], 20); track();
+};
+function stopNav() {
+  nav = false; $('nav').textContent = 'Start navigation'; $('guide').hidden = true;
+  wake?.release?.().catch(() => {}); wake = null;
+}
+async function track() {
+  const p = L.latLng(me.lat, me.lon), { i, off } = nearest(p), last = route.ll.length - 1;
+  const left = along(i, last) + (off < OFF_ROUTE_M ? off : 0);
+  if (me.acc > WEAK_GPS_M) { $('guide').hidden = false; $('guide').textContent = 'GPS signal is weak. Move to open sky.'; return; }
+  if (left < ARRIVED_M) { $('guide').hidden = false; $('guide').textContent = 'Arrived at ' + route.d.destination.name; return stopNavKeepGuide(); }
+  if (off > OFF_ROUTE_M) {
+    offCount++;
+    $('guide').hidden = false; $('guide').textContent = 'You are off the route. Finding a new one...';
+    if (offCount >= 2 && Date.now() - lastRecalc > 8000) {
+      lastRecalc = Date.now();
+      try { drawRoute(await fetchRoute(true)); offCount = 0; status('Route updated from your new position'); }
+      catch (e) { $('guide').textContent = e.message; }
+    }
+    return;
+  }
+  offCount = 0;
+  let k = 0; route.idx.forEach((s, n) => { if (s <= i) k = n; });
+  const next = route.idx[k + 1] ?? last, mins = Math.max(1, Math.ceil(left / 70));
+  $('guide').hidden = false;
+  $('guide').textContent = `${route.d.steps[k].text}. Next turn in ${Math.round(along(i, next))} m. ${Math.round(left)} m left, about ${mins} min`;
+  map.panTo(p);
+}
+function stopNavKeepGuide() { nav = false; $('nav').textContent = 'Start navigation'; wake?.release?.().catch(() => {}); wake = null; }
+</script>
