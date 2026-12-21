@@ -1,0 +1,1 @@
+{"name":"skasc-nav","private":true,"engines":{"node":">=22.13"},"scripts":{"import":"node import.js","start":"node server.js"},"dependencies":{"express":"4.21.2","qrcode":"1.5.4"}}
